@@ -1,6 +1,6 @@
 === A.I. Listing Assistant for WooCommerce ===
 Contributors: brandonrevering
-Tags: woocommerce, ai, product descriptions, openai
+Tags: woocommerce, ai, product descriptions, openai 
 Requires at least: 6.4
 Tested up to: 6.9
 Requires PHP: 7.4
